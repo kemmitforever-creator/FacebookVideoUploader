@@ -1,5 +1,13 @@
 {
-  "version": "2026.12.03-45",
-  "downloadUrl": "https://github.com/kemmitforever-creator/FacebookVideoUploader/releases/download/v2026.12.03-45/FacebookVideoUploader-CSharp.zip",
-  "signatureB64": "1Y+rrbutBEZ9Qg4xcQGFTt5B5XoiTTfe9PYpo95hNVZY/tPhCCrBJYWgXd709TJ9IoIx6FjGk3DXCJLpFuxVCg=="
+  "version": "2026.12.03-46",
+  "downloadUrl": "https://github.com/kemmitforever-creator/FacebookVideoUploader/releases/download/v2026.12.03-46/FacebookVideoUploader-CSharp.zip",
+  "signatureB64": "g2JshW7lHvJG/Zvte5+xfI5F0dlKOQCAkJ49LXY8YQ/r1liXu90fm8KfQBeqRVKuMPruAirqxiJnFInlJfNjBQ==",
+  "changes": [
+    "Bảng Nhật ký đăng + Video lỗi cập nhật trực tiếp trong lúc vòng chạy (đăng xong bài nào hiện ngay dòng đó).",
+    "Nút \"Chọn tất cả\" thành nút bật–tắt ở cả 2 bảng, nhãn đổi theo trạng thái (\"Chọn tất cả\" ↔ \"Bỏ chọn tất cả\").",
+    "Vòng mới thì 2 bảng bắt đầu trống, chỉ hiện kết quả vòng mới; lịch sử chỉ giữ tối đa 3 vòng gần nhất (mở app lại vẫn thấy vòng vừa rồi).",
+    "Đổi avatar/cover: chỉ đổi Page còn ảnh mặc định — quét trước 1 lượt toàn bộ Page, kết quả lưu vào data/page_images.json.",
+    "Bỏ dòng \"ffmpeg: đã cài ✓\" khỏi tab Đăng bài (trạng thái ffmpeg chuyển sang tab Tải video).",
+    "Hộp thoại cập nhật hiện rõ bản mới có những gì thay đổi (danh sách thay đổi + ghi chú phát hành) trước khi cập nhật."
+  ]
 }
