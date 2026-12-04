@@ -1,8 +1,8 @@
 {
-  "version": "2026.12.04-47",
-  "downloadUrl": "https://github.com/kemmitforever-creator/FacebookVideoUploader/releases/download/v2026.12.04-47/FacebookVideoUploader-CSharp.zip",
-  "signatureB64": "w62AlMpl9zlTPg8UeWiInDhLMx4jKnGPhQ4vADZIke7SLrqu+DCDfCRbeJc5fjnkYs/xM9aGJi/+0vAnyyaRAg==",
+  "version": "2026.12.04-48",
+  "downloadUrl": "https://github.com/kemmitforever-creator/FacebookVideoUploader/releases/download/v2026.12.04-48/FacebookVideoUploader-CSharp.zip",
+  "signatureB64": "9tFjH+Al2YQMB+yHYAhB7Jwxl+rjLVa9YjkSnM+cWiuc2p1W7N6hZjE7trvG5umuZAEhjJrOUIWp6LCMBLsEAQ==",
   "changes": [
-    "Sửa lag 1–3 giây khi chuyển sang tab Nhật ký đăng / Video lỗi / Thống kê: 3 bảng giờ chỉ vẽ những dòng đang nhìn thấy (cuộn tới đâu vẽ tới đó), chuyển tab tức thì và cuộn mượt."
+    "Thêm bảng xem trước đổi avatar/ảnh bìa: mỗi dòng có tên Page, ID Page, loại đổi (Avatar/Ảnh bìa/Cả hai/Bỏ qua) và nút \"Mở page\" để mở Page trên trình duyệt. Dùng ở 2 chỗ: nút \"Xem bảng xem trước\" ở mục quét ảnh mặc định và dry-run khi tick \"Xem trước\" + bấm \"Bắt đầu đổi\". Có lọc Sẽ đổi/Tất cả/Bỏ qua, ô tìm theo tên/ID và nút Xuất CSV."
   ]
 }
