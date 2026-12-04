@@ -1,8 +1,8 @@
 {
-  "version": "2026.12.04-54",
-  "downloadUrl": "https://github.com/kemmitforever-creator/FacebookVideoUploader/releases/download/v2026.12.04-54/FacebookVideoUploader-CSharp.zip",
-  "signatureB64": "nKK+K6boulxL1JVe88QxxUruXFC/Bw66dyQc/qU+Xp4EzY3m4sl2/LuBra7PuZrY9gzgsQf0RKF+Fb3e+TG6CQ==",
+  "version": "2026.12.04-55",
+  "downloadUrl": "https://github.com/kemmitforever-creator/FacebookVideoUploader/releases/download/v2026.12.04-55/FacebookVideoUploader-CSharp.zip",
+  "signatureB64": "Z+1znyxtlgL16IkKTG8M93uLV0B3FDYANuC58dxIgw+XB+KhWJc7bZX2wYgxZOlvNCsVwj2khl2xz8PDTPqrDQ==",
   "changes": [
-    "Công tắc nhãn AI mới trong nhóm Video của tab Đăng bài: gạt BẬT (mặc định) thì Reels đăng lên sẽ gắn nhãn AI, gạt TẮT thì không."
+    "Công tắc nhãn AI nhỏ lại một nửa (dài 86px, cao 24px), đổi màu BẬT xanh lá / TẮT đỏ, ghi chú \"Gắn nhãn AI cho video\"."
   ]
 }
