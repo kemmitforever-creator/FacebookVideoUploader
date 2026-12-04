@@ -1,8 +1,10 @@
 {
-  "version": "2026.12.04-50",
-  "downloadUrl": "https://github.com/kemmitforever-creator/FacebookVideoUploader/releases/download/v2026.12.04-50/FacebookVideoUploader-CSharp.zip",
-  "signatureB64": "CWb2rz7vDmh8JefxRbF9o+rOs2V0UXh0UVUEbKZtqBUMeY/AMOWU1JZ/PTUfSrWfTbtJSCLJRx7pG8KH58zIDQ==",
+  "version": "2026.12.04-51",
+  "downloadUrl": "https://github.com/kemmitforever-creator/FacebookVideoUploader/releases/download/v2026.12.04-51/FacebookVideoUploader-CSharp.zip",
+  "signatureB64": "wYr70/DpRyOIoZDSTCGdUR72SrSNwEy9qDglCPPQQHuYpM+bnR9QFv62bIt4byygeCLaiAQXz+nBBQMJAD2DBw==",
   "changes": [
-    "Sửa lọc \"Avatar có chữ\" trong bảng xem trước: bắt tất cả trang avatar chữ cái (2553 trang, kể cả trang nằm trong \"Đổi cả hai\") thay vì chỉ bắt trang chữ + đã có bìa — trước đây lọc này hiện 0 dòng. Chấp nhận trùng với \"Đổi cả hai\" để xem riêng được nhóm avatar chữ."
+    "Chạy hết toàn bộ token mỗi ngày: app tự đếm số token đang có rồi chạy hết, không xoay 5 token, không fix cứng con số nào (thêm/bớt token sau này tự theo).",
+    "Nhịp đổi 90 giây một lần (trước đây 3 phút), mỗi token bắt đầu lệch pha ngẫu nhiên 2–8 giây để không cùng gọi Facebook đúng một lúc.",
+    "Tăng gấp đôi số đổi mỗi token: 50 ảnh bìa + 30 avatar một ngày (trước đây 25 + 15), trần thời gian mỗi ngày lên 5 giờ (trước đây 2 giờ)."
   ]
 }
