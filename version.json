@@ -1,8 +1,9 @@
 {
-  "version": "2026.12.04-55",
-  "downloadUrl": "https://github.com/kemmitforever-creator/FacebookVideoUploader/releases/download/v2026.12.04-55/FacebookVideoUploader-CSharp.zip",
-  "signatureB64": "Z+1znyxtlgL16IkKTG8M93uLV0B3FDYANuC58dxIgw+XB+KhWJc7bZX2wYgxZOlvNCsVwj2khl2xz8PDTPqrDQ==",
+  "version": "2026.12.04-56.1",
+  "downloadUrl": "https://github.com/kemmitforever-creator/FacebookVideoUploader/releases/download/v2026.12.04-56.1/FacebookVideoUploader-CSharp.zip",
+  "signatureB64": "Rc0EjrcZC03g9vJ7X5UfI21onTsu5yrA8VQdeWaTLi+vVyR7B3559G8dqDg3J6D5X3orRi7GuGXJGzMC9DSCAQ==",
   "changes": [
-    "Công tắc nhãn AI nhỏ lại một nửa (dài 86px, cao 24px), đổi màu BẬT xanh lá / TẮT đỏ, ghi chú \"Gắn nhãn AI cho video\"."
+    "Chặn cập nhật theo mã key trên Sheet (mã ghi \"Không\" ở cột \"Cập nhập\" thì máy đó không cập nhật được trong app).",
+    "MakeKey: chọn Có/Không cho cập nhập ngay lúc cấp key."
   ]
 }
