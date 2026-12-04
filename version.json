@@ -3,7 +3,8 @@
   "downloadUrl": "https://github.com/kemmitforever-creator/FacebookVideoUploader/releases/download/v2026.12.04-57/FacebookVideoUploader-CSharp.zip",
   "signatureB64": "gVS610X0goukQaugmwpIC+Qor+Jm3phCKdlC0jFwe1sewf+FxP+0FBDWgnqrk35oYkCUGoLWavW2dC2DNnIGCw==",
   "changes": [
-    "Nhận diện video ngang/dọc, cắt giữ tỷ lệ gốc",
+    "Nhận diện video ngang/dọc",
+    "Cắt giữ tỷ lệ gốc",
     "Ghép outro ngang/dọc tương ứng",
     "Bundle outro ngang",
     "Caption riêng cho từng video",
