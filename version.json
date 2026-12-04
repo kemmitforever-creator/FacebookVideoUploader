@@ -1,15 +1,14 @@
 {
-  "version": "2026.12.04-57",
-  "downloadUrl": "https://github.com/kemmitforever-creator/FacebookVideoUploader/releases/download/v2026.12.04-57/FacebookVideoUploader-CSharp.zip",
-  "signatureB64": "gVS610X0goukQaugmwpIC+Qor+Jm3phCKdlC0jFwe1sewf+FxP+0FBDWgnqrk35oYkCUGoLWavW2dC2DNnIGCw==",
+  "version": "2026.12.04-58",
+  "downloadUrl": "https://github.com/kemmitforever-creator/FacebookVideoUploader/releases/download/v2026.12.04-58/FacebookVideoUploader-CSharp.zip",
+  "signatureB64": "WVLHsuPK7O+BGHiYj+sTsflSJ2S/JpLw5EdmnhyGxAB64p7nEUjgEeqQ0xRc2Br9CMwWkjErJcLV0k2BICbyBA==",
   "changes": [
-    "Nhận diện video ngang/dọc",
-    "Cắt giữ tỷ lệ gốc",
-    "Ghép outro ngang/dọc tương ứng",
-    "Bundle outro ngang",
-    "Caption riêng cho từng video",
-    "Thumbnail: chọn khung hình + 40 mẫu (20 dọc + 20 ngang)",
-    "Đổi avatar/bìa chạy liên tục",
-    "Nút X xóa file link txt đã chọn"
+    "Nhúng font trang trí tiếng Việt vào app",
+    "Chữ thumbnail có hiệu ứng thật (viền dày nhiều lớp, phát sáng, bóng mờ, gradient)",
+    "Chữ nhấn to nhỏ nhiều màu theo từng dòng",
+    "Xuống dòng đẹp, không để từ lẻ 1 dòng",
+    "Dialog thumbnail to ra + lưới ảnh minh họa 40 mẫu",
+    "Nhãn caption riêng xanh lá, nút Gắn caption vàng bo tròn",
+    "Sửa crash bảng Page đã đổi hôm nay lúc đổi avatar/bìa"
   ]
 }
