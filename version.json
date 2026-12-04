@@ -1,9 +1,8 @@
 {
-  "version": "2026.12.04-53",
-  "downloadUrl": "https://github.com/kemmitforever-creator/FacebookVideoUploader/releases/download/v2026.12.04-53/FacebookVideoUploader-CSharp.zip",
-  "signatureB64": "/dQrGZh3sAXFvheVGG8hJMuhxSO5isaN5OoqUfVYqNsSz+Gnd2HzwIgR6lS78TCyVMF6ub5XL+7hw5qXU93eDA==",
+  "version": "2026.12.04-54",
+  "downloadUrl": "https://github.com/kemmitforever-creator/FacebookVideoUploader/releases/download/v2026.12.04-54/FacebookVideoUploader-CSharp.zip",
+  "signatureB64": "nKK+K6boulxL1JVe88QxxUruXFC/Bw66dyQc/qU+Xp4EzY3m4sl2/LuBra7PuZrY9gzgsQf0RKF+Fb3e+TG6CQ==",
   "changes": [
-    "Hộp thoại đổi ảnh không khóa app nữa: đang đổi ảnh vẫn chuyển tab, soạn nội dung, tải video, xem số liệu đã lưu được.",
-    "Trong lúc đổi ảnh đang chạy chỉ còn chặn đăng vòng và lấy số liệu bảng Thống kê; các việc khác làm được bình thường."
+    "Công tắc nhãn AI mới trong nhóm Video của tab Đăng bài: gạt BẬT (mặc định) thì Reels đăng lên sẽ gắn nhãn AI, gạt TẮT thì không."
   ]
 }
