@@ -1,8 +1,11 @@
 {
-  "version": "2026.12.04-48",
-  "downloadUrl": "https://github.com/kemmitforever-creator/FacebookVideoUploader/releases/download/v2026.12.04-48/FacebookVideoUploader-CSharp.zip",
-  "signatureB64": "9tFjH+Al2YQMB+yHYAhB7Jwxl+rjLVa9YjkSnM+cWiuc2p1W7N6hZjE7trvG5umuZAEhjJrOUIWp6LCMBLsEAQ==",
+  "version": "2026.12.04-49",
+  "downloadUrl": "https://github.com/kemmitforever-creator/FacebookVideoUploader/releases/download/v2026.12.04-49/FacebookVideoUploader-CSharp.zip",
+  "signatureB64": "KNZ6klx+bSm1ftmerXQ7jG8nqrI6RjNFtfy53H89RG1Sw9l2RcuUX2sn5ECf6U862uPBnh2jCTMEYIvvyQjdCQ==",
   "changes": [
-    "Thêm bảng xem trước đổi avatar/ảnh bìa: mỗi dòng có tên Page, ID Page, loại đổi (Avatar/Ảnh bìa/Cả hai/Bỏ qua) và nút \"Mở page\" để mở Page trên trình duyệt. Dùng ở 2 chỗ: nút \"Xem bảng xem trước\" ở mục quét ảnh mặc định và dry-run khi tick \"Xem trước\" + bấm \"Bắt đầu đổi\". Có lọc Sẽ đổi/Tất cả/Bỏ qua, ô tìm theo tên/ID và nút Xuất CSV."
+    "Nhận diện avatar chữ cái khi quét: tải ảnh đại diện về soi điểm ảnh (nền 1 màu + 1 chữ ở giữa) để tính cả Page avatar chữ cái vào diện đổi avatar; quét lại dùng dữ liệu cũ đã lưu (PictureUrl) nên không cần hỏi lại Facebook từng Page. Kết quả chỉ hiện trong bảng xem trước để kiểm tra trước khi đổi thật.",
+    "Bộ lọc bảng xem trước đổi thành 4 mục theo loại đổi: Chỉ đổi ảnh bìa / Chỉ đổi avatar / Avatar có chữ / Đổi cả hai (mặc định Đổi cả hai); bỏ lọc chung Sẽ đổi / Tất cả / Bỏ qua.",
+    "Hộp thoại đổi ảnh nhớ đường dẫn thư mục/file ảnh avatar và bìa đã chọn — mở lại không phải chọn lại nữa.",
+    "Thêm bảng Page đã đổi hôm nay ngay trong hộp thoại đổi ảnh (dưới dòng tiến độ): tên Page, ID Page, đổi gì, ảnh đã dùng, nút Mở page để kiểm tra; Page nào đổi xong hiện lên ngay, mở lại giữa ngày vẫn thấy đủ."
   ]
 }
