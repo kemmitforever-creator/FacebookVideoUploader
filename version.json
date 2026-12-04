@@ -1,14 +1,19 @@
 {
-  "version": "2026.12.04-58",
-  "downloadUrl": "https://github.com/kemmitforever-creator/FacebookVideoUploader/releases/download/v2026.12.04-58/FacebookVideoUploader-CSharp.zip",
-  "signatureB64": "WVLHsuPK7O+BGHiYj+sTsflSJ2S/JpLw5EdmnhyGxAB64p7nEUjgEeqQ0xRc2Br9CMwWkjErJcLV0k2BICbyBA==",
+  "version": "2026.12.04-59",
+  "downloadUrl": "https://github.com/kemmitforever-creator/FacebookVideoUploader/releases/download/v2026.12.04-59/FacebookVideoUploader-CSharp.zip",
+  "signatureB64": "f+FekfFXSfILrSq4C7FsVEVDwRMYA5xk9oTOWiAq3Txf5l4XbL7nUOSlWcCI/b1s4nr0Pur7pHHyTNezix8HDQ==",
   "changes": [
-    "Nhúng font trang trí tiếng Việt vào app",
-    "Chữ thumbnail có hiệu ứng thật (viền dày nhiều lớp, phát sáng, bóng mờ, gradient)",
-    "Chữ nhấn to nhỏ nhiều màu theo từng dòng",
-    "Xuống dòng đẹp, không để từ lẻ 1 dòng",
-    "Dialog thumbnail to ra + lưới ảnh minh họa 40 mẫu",
-    "Nhãn caption riêng xanh lá, nút Gắn caption vàng bo tròn",
-    "Sửa crash bảng Page đã đổi hôm nay lúc đổi avatar/bìa"
+    "Kéo cạnh/góc khối chữ thumbnail để to/nhỏ, giữ tỉ lệ, hiệu ứng thu phóng theo chữ",
+    "Bôi đen chữ bằng chuột phải để chỉnh cỡ/màu/font riêng từng từ",
+    "Hiệu ứng kiểu Photoshop: Bevel & Emboss 3D, Outer Glow mạnh, Pattern Overlay, Satin",
+    "Viền theo từng mẫu, tính độ dày viền khi đo cỡ để chữ không tràn khung",
+    "Khoảng cách dòng: bôi đen dòng rồi lăn chuột giãn/co",
+    "Kéo di chuyển khối chữ trên khung hình; cỡ mặc định ~40–50% chiều cao khung, không tràn",
+    "Ô nhỏ chọn màu chữ + ô chọn font (10 font nhúng sẵn, đủ dấu tiếng Việt)",
+    "Ngắt dòng theo cụm từ của mẫu gốc (vd Vợ Cưới / Bị Bỏ Rơi)",
+    "Sửa dòng kế hoạch đổi avatar/bìa: đếm đủ 4290 Page cần avatar (1737 mặc định + 2553 chữ cái)",
+    "Chống đổi trùng Page do 2 token quản lý (chống trùng theo ID Page)",
+    "Sửa văng app khi bấm Xem bảng xem trước lúc đang đổi avatar/bìa",
+    "Chống lag: vẽ lại xem trước tối đa 10 lần/giây lúc kéo, hiệu ứng tính 1 lần rồi dùng lại"
   ]
 }
