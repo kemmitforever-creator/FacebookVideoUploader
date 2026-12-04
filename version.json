@@ -1,9 +1,14 @@
 {
-  "version": "2026.12.04-56.1",
-  "downloadUrl": "https://github.com/kemmitforever-creator/FacebookVideoUploader/releases/download/v2026.12.04-56.1/FacebookVideoUploader-CSharp.zip",
-  "signatureB64": "Rc0EjrcZC03g9vJ7X5UfI21onTsu5yrA8VQdeWaTLi+vVyR7B3559G8dqDg3J6D5X3orRi7GuGXJGzMC9DSCAQ==",
+  "version": "2026.12.04-57",
+  "downloadUrl": "https://github.com/kemmitforever-creator/FacebookVideoUploader/releases/download/v2026.12.04-57/FacebookVideoUploader-CSharp.zip",
+  "signatureB64": "gVS610X0goukQaugmwpIC+Qor+Jm3phCKdlC0jFwe1sewf+FxP+0FBDWgnqrk35oYkCUGoLWavW2dC2DNnIGCw==",
   "changes": [
-    "Chặn cập nhật theo mã key trên Sheet (mã ghi \"Không\" ở cột \"Cập nhập\" thì máy đó không cập nhật được trong app).",
-    "MakeKey: chọn Có/Không cho cập nhập ngay lúc cấp key."
+    "Nhận diện video ngang/dọc, cắt giữ tỷ lệ gốc",
+    "Ghép outro ngang/dọc tương ứng",
+    "Bundle outro ngang",
+    "Caption riêng cho từng video",
+    "Thumbnail: chọn khung hình + 40 mẫu (20 dọc + 20 ngang)",
+    "Đổi avatar/bìa chạy liên tục",
+    "Nút X xóa file link txt đã chọn"
   ]
 }
