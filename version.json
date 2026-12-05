@@ -1,19 +1,13 @@
 {
-  "version": "2026.12.05-60",
-  "downloadUrl": "https://github.com/kemmitforever-creator/FacebookVideoUploader/releases/download/v2026.12.05-60/FacebookVideoUploader-CSharp.zip",
-  "signatureB64": "peNakvhxxN+0H7H2T7H882Fh9l/gcuk4K3PxpvJ2iiZllA4K3/wLMzOmv4sKI5qrdnhQaRl1ukZ1aXgt2L14Dw==",
+  "version": "2026.12.05-61",
+  "downloadUrl": "https://github.com/kemmitforever-creator/FacebookVideoUploader/releases/download/v2026.12.05-61/FacebookVideoUploader-CSharp.zip",
+  "signatureB64": "REwJ08LwF52wQwK5w3hzj+EK23FpG81zQk/+tl5JgoyEVBETQ7Zz8xlWV/OktSc+IBXXIvicsTcmnHgALq7CDQ==",
   "changes": [
-    "Xem trước thumbnail vẽ đúng trên hình chữ nhật video thật (không còn lệch khung)",
-    "Giữ nguyên xuống dòng gõ tay trong ô chữ (ngắt dòng cưỡng bức theo đoạn)",
-    "Viền/lót/bóng/phát sáng thu nhỏ theo tỉ lệ chữ cho hài hòa",
-    "Giãn cách dòng nới rộng 0,5–3,0 (lăn chuột trên dòng bôi đen)",
-    "Kéo khối chữ được kịch khung video nhưng không vượt qua; thêm dòng khi khối ở đáy thì đáy giữ nguyên",
-    "Quy tắc cứng: khối chữ không bao giờ tràn khung sau mọi thay đổi",
-    "Thêm 9 font đủ dấu Việt chuẩn 124 ký tự: Sriracha, Baloo 2, Itim, Mali, Sigmar One, Bungee, Fredoka VN, Ma Shan Zheng VN, Permanent Marker VN",
-    "Thêm 8 texture JPG (vàng gương, lửa, bạc, nứt đá, kim tuyến, băng, khói tím, sờn) tô chữ bằng Pattern Overlay",
-    "Mặt nạ alpha sờn/rách từ texture distress (đục lỗ mép chữ)",
-    "Trang trí vẽ bằng code: huy hiệu, con dấu đỏ, khung vàng, thẻ trắng, ruy băng, dải chéo, starburst, cạnh tua rua, dải tối",
-    "Thêm 120 mẫu thumbnail mới V21–H80 (tổng 160 mẫu: 80 dọc + 80 ngang)",
-    "Sửa tỉ lệ dòng mẫu V21 Chồng Nghèo Hóa Ra Tỷ Phú: TỶ PHÚ to nhất duy nhất"
+    "Mọi chữ \"TẬP\" về mặc định \"TẬP 1\" (TẬP 2–21, TẬP CUỐI, TẬP MỚI)",
+    "Ruy băng banner mang đúng tiêu đề sếp gõ, không còn khối chữ riêng chồng lên",
+    "Chữ starburst nằm gọn trong tâm vàng, không tràn ra nền tối",
+    "App tự nhận toàn bộ font Unicode cài trên máy (19 font nhúng + font Windows, kiểm chứng đủ dấu Việt)",
+    "Font đã chọn không còn trên máy thì tự về Be Vietnam Pro, không văng dialog",
+    "Nút chọn ảnh làm thẳng thumbnail (dùng ảnh nguyên bản, không gõ chữ lên trên); nút dùng lại khung video để quay về soạn chữ"
   ]
 }
